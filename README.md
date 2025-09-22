@@ -33,8 +33,8 @@ Developers → both members contribute to coding and implementation.
 
 🔗 Useful Links
 
-OneNote Shared Notebook: [Insert link here]
+OneNote Shared Notebook: https://atlantictu-my.sharepoint.com/:o:/g/personal/g00437444_atu_ie/Epi-rgeNtbhJhF51YpkdVJUB9GrRLSZoXxhwfL4EOYiaHw?email=Joseph.Corr%40atu.ie&e=yEuWZn
 
-Jira Project: [Insert link here]
+Jira Project: https://thevalyrianflames.atlassian.net/jira/software/projects/VF/boards/2
 
-MS Project File: [Insert link here]
+MS Project File: https://thevalyrianflames.atlassian.net/jira/software/projects/VF/boards/2
